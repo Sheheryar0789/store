@@ -42,4 +42,11 @@ class TTexts {
       'Your account has been created successfull!';
   static const String accountCreatedSubTitle =
       'Welcome to your ultimate shopping destination: Your account is created. Unleash the joy of seemless online shopping';
+  static const String forgotPasswordSubTitle =
+      "Don't worry sometimes people forget too. Enter your email and we will send you the password reset link.";
+  static const String submit = 'Submit';
+  static const String passwordResetLinkSent = 'Password Reset Email Sent';
+  static const String passwordResetSubTitle =
+      "Your account security is our priority! We've sent you a secure link to reset your password and keep your account protected";
+  static const String done = 'Done';
 }

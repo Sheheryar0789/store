@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
+import 'package:store/features/authentication/view/login/forgot_password.dart';
 import 'package:store/features/authentication/view/signup/signup.dart';
 import 'package:store/utils/constants/sizes.dart';
 import 'package:store/utils/constants/text_strings.dart';
@@ -44,8 +45,11 @@ class TLoginForm extends StatelessWidget {
                     Text(TTexts.rememberMe),
                   ],
                 ),
+                //forgotPassword
                 TextButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Get.to(() => ForgotPasswordPage());
+                  },
                   child: Text(TTexts.forgotPassword),
                 ),
                 SizedBox(height: TSizes.spaceBtwSections),
